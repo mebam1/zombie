@@ -1,0 +1,24 @@
+# Unity creates these when the Game project is opened or built.
+/Game/[Ll]ibrary/
+/Game/[Tt]emp/
+/Game/[Oo]bj/
+/Game/[Ll]ogs/
+/Game/[Uu]ser[Ss]ettings/
+/Game/[Mm]emoryCaptures/
+/Game/[Rr]ecordings/
+/Game/[Bb]uild/
+/Game/[Bb]uilds/
+/Builds/*
+!/Builds/Wallkeeper-preview.png
+!/Builds/Wallkeeper-policies.png
+
+# Editor-generated solution and local IDE settings
+/Game/*.csproj
+/Game/*.sln
+/Game/*.slnx
+.vs/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db

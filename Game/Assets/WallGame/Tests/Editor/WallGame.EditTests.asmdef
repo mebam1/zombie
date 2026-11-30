@@ -1,0 +1,13 @@
+{
+  "name": "WallGame.EditTests",
+  "rootNamespace": "WallGame.Tests",
+  "references": [
+    "WallGame.Rules"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

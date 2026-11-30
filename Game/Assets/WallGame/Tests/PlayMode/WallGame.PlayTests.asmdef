@@ -1,0 +1,11 @@
+{
+  "name": "WallGame.PlayTests",
+  "rootNamespace": "WallGame.Tests",
+  "references": [
+    "UnityEngine.UI"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "autoReferenced": false
+}
