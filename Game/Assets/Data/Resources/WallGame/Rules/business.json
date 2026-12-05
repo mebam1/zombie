@@ -1,9 +1,0 @@
-{
-  "rows": [
-    {"name":"조달","price":4,"dur":5,"duration":1,"yieldBase":6,"yieldUp":8},
-    {"name":"공방","price":4,"dur":6,"duration":1,"yieldBase":2,"yieldUp":3},
-    {"name":"수리","price":4,"dur":5,"duration":1,"yieldBase":5,"yieldUp":7},
-    {"name":"훈련소","price":5,"dur":4,"duration":2,"yieldBase":1,"yieldUp":1},
-    {"name":"구조","price":6,"dur":6,"duration":3,"yieldBase":2,"yieldUp":2}
-  ]
-}
